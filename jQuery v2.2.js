@@ -237,7 +237,6 @@ alert('The right of '+identifier+' is auto. Unable to calculate number.');
 return NaN;
 }
 return parseInt(b);
-alert('Functionized');
 }
 return this.each(function(){
 $(this).css('right',a);
@@ -561,7 +560,6 @@ exitAjax();
 
 $.fn.slideRight = function(duration=400){
  return this.each(function(){
- alert('Functionized');
   let $el = $(this)
   $el.stop(true) // stop ongoing animation
 
